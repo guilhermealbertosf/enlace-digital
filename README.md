@@ -12,9 +12,11 @@ Confira o Enlace Digital em funcionamento:
 
 O **Enlace Digital** é uma proposta de solução digital que busca facilitar o acesso a informações sobre instituições de ensino que oferecem adaptações específicas para pessoas com deficiência (PCD).
 
-Atualmente, muitas escolas se apresentam como acessíveis, mas oferecem apenas determinados recursos de acessibilidade. Essa generalização dificulta que famílias encontrem instituições realmente preparadas para atender às necessidades específicas de seus filhos.
+O projeto foi desenvolvido no contexto da formação **Inclusão Produtiva e Preparação para o Mercado**, realizada pelo **Instituto Localiza em parceria com a Cesar School**.
 
-A proposta é centralizar e tornar mais transparentes essas informações, contribuindo para uma escolha escolar mais consciente e inclusiva.
+A iniciativa surgiu da dificuldade enfrentada por famílias na busca por escolas que atendam às necessidades específicas de seus filhos. Muitas instituições se apresentam como acessíveis, mas oferecem apenas determinados recursos de acessibilidade, dificultando uma escolha escolar consciente.
+
+A proposta é centralizar e tornar mais transparentes essas informações, contribuindo para uma educação mais inclusiva.
 
 ## 🎯 Problemática
 
@@ -56,6 +58,22 @@ O levantamento realizado durante a identificação da problemática reuniu dados
 
 Esses dados reforçam a importância de iniciativas que facilitem o acesso a informações sobre inclusão e acessibilidade no ambiente educacional.
 
+## 🎓 Formação e desenvolvimento
+
+O Enlace Digital foi desenvolvido durante a formação **Inclusão Produtiva e Preparação para o Mercado**, realizada pelo **Instituto Localiza em parceria com a Cesar School**, em Recife (PE).
+
+Durante a formação, atuei no desenvolvimento do **Front-end do projeto**, aplicando conhecimentos e habilidades trabalhados ao longo do curso, incluindo:
+
+- Letramento Digital.
+- Fundamentos de Inteligência Artificial.
+- Git e GitHub.
+- Fundamentos de Design e utilização do Figma.
+- Resolução de problemas.
+- Desenvolvimento de ideias inovadoras.
+- Comunicação e apresentação de projetos (Pitch).
+
+A experiência proporcionou a aplicação prática de conhecimentos tecnológicos e de design na construção de uma solução voltada a um problema social.
+
 ## 🔎 Referências
 
 As informações utilizadas na identificação e contextualização da problemática foram obtidas por meio das seguintes fontes:
@@ -69,5 +87,3 @@ As informações utilizadas na identificação e contextualização da problemá
 ---
 
 **Enlace Digital — Educação inclusiva começa com informação acessível.**
-
-
