@@ -19,8 +19,8 @@
   border: 0;
   border-radius: 999px;
 
-  background: linear-gradient(135deg, #6446A8, var(--roxo));
-  box-shadow: 0 10px 24px rgba(83, 56, 134, .35);
+  background: var(--botao-gradiente);
+  box-shadow: 0 10px 24px var(--botao-sombra);
   color: #fff;
 
   font: inherit;
@@ -37,14 +37,14 @@
 
 /* Roxo bem escuro (usado ao lado do laranja, no topo) */
 .botao-escuro {
-  background: var(--roxo-escuro);
-  box-shadow: 0 10px 24px rgba(0, 0, 0, .3);
+  background: var(--botao-escuro-fundo);
+  box-shadow: var(--botao-escuro-sombra);
 }
 
 .botao-destaque {
-  background: linear-gradient(135deg, #E27A35, var(--laranja));
-  box-shadow: 0 10px 24px rgba(217, 107, 39, .4);
-  color: var(--texto);
+  background: var(--botao-destaque);
+  box-shadow: 0 10px 24px var(--botao-destaque-sombra);
+  color: var(--texto-sobre-laranja);
   font-size: 20px;
 }
 
@@ -57,13 +57,11 @@
    -------------------------------------------------------------------------- */
 .cartao {
   padding: 28px;
-  border: 1px solid rgba(255, 255, 255, .9);
+  border: 1px solid var(--superficie-borda);
   border-radius: 28px;
-  background: rgba(255, 255, 255, .8);
+  background: var(--superficie);
   backdrop-filter: blur(14px);
-  box-shadow:
-    0 18px 40px rgba(33, 37, 41, .08),
-    0 2px 6px rgba(33, 37, 41, .04);
+  box-shadow: var(--sombra-cartao);
   transition: transform .25s, box-shadow .25s;
 }
 
@@ -97,9 +95,9 @@
 
 .vidro {
   padding: 16px 20px;
-  border: 1px solid rgba(255, 255, 255, .85);
+  border: 1px solid var(--vidro-borda);
   border-radius: 20px;
-  background: rgba(255, 255, 255, 0.7);
+  background: var(--superficie-vidro);
   backdrop-filter: blur(16px);
   box-shadow: 0 12px 32px rgba(33, 37, 41, .12);
 }
@@ -129,7 +127,7 @@
   display: block;
   height: 14px;
   border-radius: 7px;
-  background: rgba(83, 56, 134, .1);
+  background: var(--trilho);
   overflow: hidden;
 }
 
@@ -139,7 +137,7 @@
   width: var(--largura);
   height: 100%;
   border-radius: 7px;
-  background: linear-gradient(90deg, var(--laranja), #EB9150);
+  background: linear-gradient(90deg, var(--laranja), var(--laranja-claro));
 }
 
 .barra-nota strong {
@@ -157,8 +155,8 @@
   margin: 0 8px 8px 0;
   padding: 3px 14px;
   border-radius: 999px;
-  background: rgba(83, 56, 134, .1);
-  color: var(--roxo);
+  background: var(--etiqueta-fundo);
+  color: var(--link);
   font-size: 16px;
   font-weight: 700;
 }
@@ -193,7 +191,7 @@
   height: 34px;
   margin-right: 10px;
   border-radius: 50%;
-  background: var(--roxo);
+  background: var(--selecionado);
   color: #fff;
   font-size: 16px;
 }
@@ -204,7 +202,7 @@
   height: 120px;
   margin-bottom: 16px;
   border-radius: 20px;
-  background: linear-gradient(135deg, var(--roxo), #7D5FBF);
+  background: linear-gradient(135deg, var(--roxo), var(--roxo-claro));
   overflow: hidden;
 }
 
@@ -222,9 +220,9 @@
   right: 12px;
   padding: 4px 16px;
   border-radius: 999px;
-  background: var(--laranja);
+  background: var(--selo-fundo);
   box-shadow: 0 8px 18px rgba(0, 0, 0, .25);
-  color: var(--texto);
+  color: var(--texto-sobre-laranja);
   font-size: 22px;
   font-weight: 700;
 }
@@ -249,7 +247,7 @@
   margin: 0;
   padding: 14px 0;
   border: 0;
-  border-top: 1px solid rgba(83, 56, 134, .12);
+  border-top: 1px solid var(--linha);
 }
 
 /* A legenda existe para leitores de tela; quem enxerga vê o .rotulo */
@@ -282,24 +280,24 @@
   place-items: center;
   width: 48px;
   height: 48px;
-  border: 2px solid rgba(83, 56, 134, .35);
+  border: 2px solid var(--campo-borda);
   border-radius: 16px;
-  background: rgba(255, 255, 255, .9);
+  background: var(--campo-fundo);
   box-shadow: 0 4px 10px rgba(33, 37, 41, .06);
-  color: var(--roxo);
+  color: var(--link);
   font-weight: 700;
 }
 
 /* Opção marcada */
 .opcao input:checked + span {
-  border-color: var(--roxo);
-  background: var(--roxo);
+  border-color: var(--selecionado);
+  background: var(--selecionado);
   color: #fff;
 }
 
 /* Opção selecionada pelo teclado */
 .opcao input:focus-visible + span {
-  outline: 3px solid var(--roxo);
+  outline: 3px solid var(--foco);
   outline-offset: 3px;
 }
 
@@ -319,9 +317,10 @@ select {
   width: 100%;
   min-height: 48px;
   padding: 0 12px;
-  border: 2px solid rgba(83, 56, 134, .35);
+  border: 2px solid var(--campo-borda);
   border-radius: 16px;
-  background: rgba(255, 255, 255, .9);
+  background: var(--campo-fundo);
+  color: var(--texto);
   font: inherit;
 }
 
@@ -333,14 +332,14 @@ label.campo {
 
 /* "Mais adaptações", "Endereço e contato"... */
 details {
-  border-top: 1px solid rgba(83, 56, 134, .12);
+  border-top: 1px solid var(--linha);
 }
 
 summary {
   display: flex;
   align-items: center;
   min-height: 52px;
-  color: var(--roxo);
+  color: var(--link);
   font-weight: 700;
   cursor: pointer;
 }
@@ -349,7 +348,7 @@ summary {
 .agradecimento {
   margin-top: 16px;
   font-weight: 700;
-  color: var(--roxo);
+  color: var(--link);
 }
 
 
@@ -398,6 +397,8 @@ summary {
   padding: 0 14px;
   border: 0;
   border-radius: 10px;
+  background: var(--superficie-solida);
+  color: var(--texto);
   font: inherit;
   font-size: 15px;
 }

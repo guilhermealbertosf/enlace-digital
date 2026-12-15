@@ -35,7 +35,7 @@
   content: '';
   position: absolute;
   inset: 0;
-  background: rgba(255, 255, 255, .08);
+  background: var(--topo-forma);
   clip-path: polygon(58% 100%, 100% 22%, 100% 100%);
 }
 
@@ -73,6 +73,18 @@
   display: block;
   width: 100%;
   height: auto;
+}
+
+/* No modo escuro a imagem perde um pouco de brilho para combinar com o fundo */
+:root[data-tema="escuro"] #imagem-familia {
+  filter: brightness(.86) saturate(.92);
+}
+
+/* Círculo laranja das ilustrações (molde dos cartões e arte do celular):
+   usa o laranja queimado do tema em vez do laranja vivo do desenho */
+:root[data-tema="escuro"] .molde-svg circle[fill="#D96B27"],
+:root[data-tema="escuro"] #ilustracao circle[fill="#D96B27"] {
+  fill: var(--selo-fundo);
 }
 
 /* A ilustração com o cartão da escola em destaque só aparece no celular.
@@ -151,7 +163,7 @@
 }
 
 #destaques .cartao {
-  background: var(--fundo);
+  background: var(--cartao-sobre-painel);
 }
 
 
@@ -180,8 +192,9 @@
   margin-bottom: 8px;
   border: 0;
   border-radius: 10px;
-  background: linear-gradient(#F1EEF6, #D3CCE1);
+  background: var(--seletor-bairro);
   box-shadow: 0 4px 10px rgba(33, 37, 41, .15);
+  color: var(--texto);
   font-weight: 700;
 }
 
@@ -191,9 +204,9 @@
   margin: 0 0 24px 40px;
   padding: 12px 44px;
   border-radius: 0 0 18px 18px;
-  background: #fff;
+  background: var(--superficie-solida);
   box-shadow: 0 10px 20px rgba(33, 37, 41, .12);
-  color: var(--roxo);
+  color: var(--link);
   font-weight: 700;
 }
 
@@ -234,8 +247,9 @@
   padding: 0 20px 0 52px;
   border: 0;
   border-radius: 999px;
-  background: #fff;
+  background: var(--superficie-solida);
   box-shadow: 0 8px 18px rgba(33, 37, 41, .14);
+  color: var(--texto);
   font: inherit;
   font-size: 16px;
 }
@@ -256,7 +270,7 @@
   gap: 20px;
   padding: 20px;
   border-radius: 32px;
-  background: rgba(255, 255, 255, .75);
+  background: var(--superficie-escola-topo);
   box-shadow: 0 30px 60px rgba(83, 56, 134, .18);
 }
 
@@ -281,9 +295,9 @@
   width: fit-content;
   margin: 20px 0 28px;
   padding: 12px 22px;
-  border: 1.5px solid var(--roxo);
+  border: 1.5px solid var(--realce-borda);
   border-radius: 14px;
-  background: #fff;
+  background: var(--superficie-solida);
 }
 
 .nota-caixa > span:last-child {
@@ -292,7 +306,7 @@
 }
 
 .nota-caixa .nota {
-  color: var(--roxo);
+  color: var(--titulo);
   font-size: 44px;
   font-weight: 700;
   line-height: 1;
@@ -329,6 +343,11 @@
   min-height: 300px;
   object-fit: cover;
   border-radius: 24px;
+}
+
+/* Mapa claro demais para o fundo escuro: baixa um pouco o brilho */
+:root[data-tema="escuro"] .escola-mapa img {
+  filter: brightness(.8) contrast(1.05);
 }
 
 .endereco-escola {
@@ -379,7 +398,7 @@
   height: 12px;
   overflow: hidden;
   border-radius: 999px;
-  background: #e8e5ee;
+  background: var(--trilho-nota);
 }
 
 .avaliacao-grupo-trilho span {
@@ -387,7 +406,7 @@
   width: var(--progresso);
   height: 100%;
   border-radius: inherit;
-  background: linear-gradient(90deg, var(--laranja), #e79a5b);
+  background: linear-gradient(90deg, var(--laranja), var(--laranja-claro));
 }
 
 .avaliacao-grupo-nota {
@@ -404,7 +423,7 @@
 }
 
 .review-familia + .review-familia {
-  border-top: 1px solid rgba(83, 56, 134, .16);
+  border-top: 1px solid var(--linha-review);
 }
 
 .review-cabecalho {
@@ -420,7 +439,7 @@
   height: 48px;
   overflow: hidden;
   border-radius: 50%;
-  background: #dedede;
+  background: var(--avatar-fundo);
 }
 
 .review-avatar::before,
@@ -428,7 +447,7 @@
   position: absolute;
   left: 50%;
   display: block;
-  background: #888;
+  background: var(--avatar-figura);
   content: "";
   transform: translateX(-50%);
 }
@@ -541,7 +560,7 @@
 
 .sobre-grade .cartao {
   border: 0;
-  background: linear-gradient(150deg, var(--roxo), #5F44A0);
+  background: linear-gradient(150deg, var(--roxo), var(--roxo-medio));
   color: #fff;
 }
 

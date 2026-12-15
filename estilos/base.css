@@ -12,17 +12,69 @@
    Cores e medidas (mude aqui e a página inteira muda)
    -------------------------------------------------------------------------- */
 :root {
+  /* Diz ao navegador que a página é clara (barras de rolagem, campos nativos) */
+  color-scheme: light;
+
   /* Paleta do Figma: fundo claro #F8F9FA, roxo #533886, laranja #D96B27,
      texto #212529 e texto com menos destaque #727577 */
   --fundo: #F8F9FA;
   --roxo: #533886;
   --roxo-claro: #7D5FBF;
   --roxo-escuro: #3F2A69;
+  --roxo-medio: #5F44A0;
   --laranja: #D96B27;
+  --laranja-claro: #EB9150;
 
   /* Textos */
   --texto: #212529;
   --texto-suave: #727577;
+  --texto-sobre-laranja: #212529;   /* texto em cima de botão/selo laranja */
+  --titulo: #533886;                /* h1 e h2 */
+  --link: #533886;                  /* links, etiquetas, resumos */
+  --foco: #533886;                  /* contorno de quem navega pelo teclado */
+
+  /* Botões */
+  --botao-gradiente: linear-gradient(135deg, #6446A8, #533886);
+  --botao-sombra: rgba(83, 56, 134, .35);
+  --botao-escuro-fundo: var(--roxo-escuro);
+  --botao-escuro-sombra: 0 10px 24px rgba(0, 0, 0, .3);
+  --botao-destaque: linear-gradient(135deg, #E27A35, #D96B27);
+  --botao-destaque-sombra: rgba(217, 107, 39, .4);
+  --selo-fundo: #D96B27;
+  --selecionado: #533886;           /* opção marcada e numerinho da lista */
+
+  /* Cabeçalho, rodapé e fundo da página */
+  --cabecalho-fundo: linear-gradient(90deg, var(--roxo-escuro), var(--roxo) 55%, #6A4DAA);
+  --cabecalho-sombra: rgba(83, 56, 134, .28);
+  --rodape-fundo: linear-gradient(90deg, #563A8F, #6F4EB6 48%, #7B5BBD);
+  --mancha-1: rgba(83, 56, 134, .16);
+  --mancha-2: rgba(217, 107, 39, .12);
+  --mancha-3: rgba(83, 56, 134, .07);
+  --topo-forma: rgba(255, 255, 255, .08);
+  --ilustracao-fim: #8A6CCB;
+
+  /* Superfícies: cartões, vidro, campos e linhas */
+  --superficie: rgba(255, 255, 255, .8);
+  --superficie-borda: rgba(255, 255, 255, .9);
+  --superficie-vidro: rgba(255, 255, 255, .7);
+  --vidro-borda: rgba(255, 255, 255, .85);
+  --superficie-solida: #fff;
+  --superficie-escola-topo: rgba(255, 255, 255, .75);
+  --cartao-sobre-painel: var(--fundo);
+  --campo-borda: rgba(83, 56, 134, .35);
+  --campo-fundo: rgba(255, 255, 255, .9);
+  --seletor-bairro: linear-gradient(#F1EEF6, #D3CCE1);
+  --realce-borda: #533886;
+  --linha: rgba(83, 56, 134, .12);
+  --linha-review: rgba(83, 56, 134, .16);
+  --trilho: rgba(83, 56, 134, .1);
+  --trilho-nota: #e8e5ee;
+  --etiqueta-fundo: rgba(83, 56, 134, .1);
+  --avatar-fundo: #dedede;
+  --avatar-figura: #888;
+  --sombra-cartao:
+    0 18px 40px rgba(33, 37, 41, .08),
+    0 2px 6px rgba(33, 37, 41, .04);
 
   /* Fonte pensada para leitura fácil */
   --fonte: 'Atkinson Hyperlegible', system-ui, sans-serif;
@@ -30,6 +82,73 @@
   /* Altura do cabeçalho fixo. Serve para o título da seção
      não ficar escondido atrás dele quando o menu rola a página. */
   --altura-cabecalho: 88px;
+}
+
+
+/* --------------------------------------------------------------------------
+   MODO ESCURO
+   Só troca os valores das variáveis acima. O JavaScript (scripts/tema.js)
+   coloca data-tema="escuro" no <html> quando esse modo está ligado.
+   Cores baseadas na referência do Figma: fundo azul-noite, roxo profundo
+   e laranja queimado.
+   -------------------------------------------------------------------------- */
+:root[data-tema="escuro"] {
+  color-scheme: dark;
+
+  --fundo: #140C32;
+  --roxo: #2B2062;
+  --roxo-claro: #3E3181;
+  --roxo-escuro: #170E3D;
+  --roxo-medio: #35297A;
+  --laranja: #B05F28;
+  --laranja-claro: #CE8048;
+
+  --texto: #ECE8F8;
+  --texto-suave: #ADA6C8;
+  --texto-sobre-laranja: #fff;
+  --titulo: #fff;
+  --link: #CDBDF8;
+  --foco: #CDBDF8;
+
+  --botao-gradiente: linear-gradient(135deg, #5B45B8, #4A38A0);
+  --botao-sombra: rgba(0, 0, 0, .4);
+  --botao-escuro-fundo: #1F1A52;
+  --botao-escuro-sombra: 0 0 0 1px rgba(205, 189, 248, .22), 0 10px 24px rgba(0, 0, 0, .4);
+  --botao-destaque: linear-gradient(135deg, #BC6A33, #A85A27);
+  --botao-destaque-sombra: rgba(0, 0, 0, .4);
+  --selo-fundo: #A85A27;
+  --selecionado: #6A4FC2;
+
+  --cabecalho-fundo: linear-gradient(90deg, #1B1146, #2A2062 55%, #32287A);
+  --cabecalho-sombra: rgba(0, 0, 0, .45);
+  --rodape-fundo: linear-gradient(90deg, #170E3D, #221A5C 48%, #2B2070);
+  --mancha-1: rgba(110, 80, 200, .20);
+  --mancha-2: rgba(176, 95, 40, .10);
+  --mancha-3: rgba(110, 80, 200, .10);
+  --topo-forma: rgba(130, 100, 220, .16);
+  --ilustracao-fim: #4B3C9A;
+
+  --superficie: rgba(30, 22, 72, .82);
+  --superficie-borda: rgba(170, 150, 235, .2);
+  --superficie-vidro: rgba(30, 22, 72, .72);
+  --vidro-borda: rgba(170, 150, 235, .22);
+  --superficie-solida: #1E1648;
+  --superficie-escola-topo: rgba(30, 22, 72, .8);
+  --cartao-sobre-painel: #1E1648;
+  --campo-borda: rgba(170, 150, 235, .4);
+  --campo-fundo: #241B58;
+  --seletor-bairro: linear-gradient(#2E2470, #241B58);
+  --realce-borda: #8F78DB;
+  --linha: rgba(170, 150, 235, .2);
+  --linha-review: rgba(170, 150, 235, .2);
+  --trilho: rgba(170, 150, 235, .18);
+  --trilho-nota: rgba(170, 150, 235, .2);
+  --etiqueta-fundo: rgba(170, 150, 235, .16);
+  --avatar-fundo: #3A3070;
+  --avatar-figura: #9186C4;
+  --sombra-cartao:
+    0 18px 40px rgba(0, 0, 0, .35),
+    0 2px 6px rgba(0, 0, 0, .25);
 }
 
 
@@ -62,14 +181,14 @@ body {
 
   /* Fundo claro com três "manchas" de cor bem suaves pq é bom assim ;*/
   background:
-    radial-gradient(900px 520px at 88% -8%, rgba(83, 56, 134, .16), transparent),
-    radial-gradient(700px 420px at -8% 18%, rgba(217, 107, 39, .12), transparent),
-    radial-gradient(800px 500px at 60% 70%, rgba(83, 56, 134, .07), transparent),
+    radial-gradient(900px 520px at 88% -8%, var(--mancha-1), transparent),
+    radial-gradient(700px 420px at -8% 18%, var(--mancha-2), transparent),
+    radial-gradient(800px 500px at 60% 70%, var(--mancha-3), transparent),
     var(--fundo);
 }
 
 a {
-  color: var(--roxo);
+  color: var(--link);
 }
 
 p {
@@ -80,7 +199,7 @@ p {
 h1,
 h2 {
   margin: 0 0 16px;
-  color: var(--roxo);
+  color: var(--titulo);
   line-height: 1.15;
   letter-spacing: -.01em;
 }
@@ -124,7 +243,7 @@ h3 { font-size: 20px; margin: 0 0 4px; }
 
 /* Contorno bem visível pra quem navega pelo teclado */
 :focus-visible {
-  outline: 3px solid var(--roxo);
+  outline: 3px solid var(--foco);
   outline-offset: 3px;
 }
 
@@ -144,8 +263,8 @@ header {
   gap: 8px;
   padding: 10px 48px;
 
-  background: linear-gradient(90deg, var(--roxo-escuro), var(--roxo) 55%, #6A4DAA);
-  box-shadow: 0 10px 30px rgba(83, 56, 134, .28);
+  background: var(--cabecalho-fundo);
+  box-shadow: 0 10px 30px var(--cabecalho-sombra);
   color: #fff;
 }
 
@@ -188,12 +307,59 @@ header :focus-visible {
 .botao-entrar {
   min-height: 44px;
   padding: 8px 28px;
-  color: var(--texto);
+  color: var(--texto-sobre-laranja);
   font-size: 17px;
 }
 
 header .botao-entrar {
-  color: var(--texto);
+  color: var(--texto-sobre-laranja);
+}
+
+/* Grupo da direita do cabeçalho: botão de tema + botão "Entrar" */
+.acoes-cabecalho {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Botão redondo que troca entre o tema claro e o escuro (scripts/tema.js).
+   No tema claro mostra a lua ("ir para o escuro"); no escuro mostra o sol. */
+.botao-tema {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 2px solid rgba(255, 255, 255, .55);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .12);
+  color: #fff;
+  cursor: pointer;
+  transition: background .2s, transform .2s;
+}
+
+.botao-tema:hover {
+  background: rgba(255, 255, 255, .24);
+  transform: translateY(-1px);
+}
+
+.botao-tema svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.botao-tema .icone-sol,
+:root[data-tema="escuro"] .botao-tema .icone-lua {
+  display: none;
+}
+
+:root[data-tema="escuro"] .botao-tema .icone-sol {
+  display: block;
 }
 
 /* Botão do menu (só aparece no celular, veja mobile.css) */
@@ -242,7 +408,7 @@ header .botao-entrar {
 .footer-modern {
   margin-top: 96px;
   padding: 36px 48px 22px;
-  background: linear-gradient(90deg, #563A8F, #6F4EB6 48%, #7B5BBD);
+  background: var(--rodape-fundo);
   color: #fff;
   border-top: 3px solid #2BB4FF;
 }
