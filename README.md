@@ -4,9 +4,13 @@
 
 ## 🌐 Acesse o projeto
 
-Confira o Enlace Digital em funcionamento:
+Confira a Interface do Enlace Digital em funcionamento:
 
+FRONTEND - Desenvolvido por mim
 🔗 **[Visualizar site](https://guilhermealbertosf.github.io/projeto-acessibilidade/)**
+
+BACKEND - Desenvolvido por Ryan (dá uma conferida lá que o cara é fera)
+🔗 **[Visualizar backend](https://github.com/RyanLessa/enlace_digital)**
 
 ## 📌 Sobre o projeto
 
@@ -73,6 +77,9 @@ Durante a formação, atuei no desenvolvimento do **Front-end do projeto**, apli
 - Comunicação e apresentação de projetos (Pitch).
 
 A experiência proporcionou a aplicação prática de conhecimentos tecnológicos e de design na construção de uma solução voltada a um problema social.
+
+## 🛠️ Equipe
+**Guilherme Alberto • Ryan Lima • Pablo Henrique • Pedro Henrique • Rayan Gonçalves **
 
 ## 🔎 Referências
 
